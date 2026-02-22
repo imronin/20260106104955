@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ report.title }}</title>
+    <link rel="stylesheet" href="{{ css_path }}">
+</head>
+<body class="cover-page">
+    <div class="cover-container">
+        <div class="cover-header">
+            <div class="report-badge">第 {{ report.issue_number }} 期</div>
+            <div class="report-date">{{ report.publish_date }}</div>
+        </div>
+        
+        <div class="cover-title">
+            <h1>{{ report.title }}</h1>
+            <div class="title-decoration"></div>
+        </div>
+        
+        <div class="cover-content">
+            <div class="content-section">
+                <h2>本期导读</h2>
+                <div class="summary-box">
+                    {% for category in categories %}
+                    <div class="category-summary">
+                        <strong>{{ category.name }}</strong>
+                        <span>{{ category.count }} 篇</span>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+        
+        <div class="cover-footer">
+            <div class="publisher">{{ report.publisher }}</div>
+            <div class="footer-decoration"></div>
+        </div>
+    </div>
+</body>
+</html>

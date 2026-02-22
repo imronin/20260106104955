@@ -1,0 +1,57 @@
+# 快速参考卡片
+
+## 当前环境 ✅
+- Python: 3.14.2
+- pip: 25.3
+- 依赖包: 已安装完整
+- 项目状态: 准备就绪
+
+## 快速运行（3种方式）
+
+### 方式 1: 批处理脚本（推荐）
+```
+双击: 智能处理运行脚本.bat
+```
+
+### 方式 2: 手动分步
+```powershell
+cd c:/Users/Administrator/CodeBuddy/20260106104955/EduDigest-Automation
+python simple_crawler.py
+python smart_processor.py
+python generate_intelligent_pdf.py
+```
+
+### 方式 3: 一键运行
+```powershell
+cd c:/Users/Administrator/CodeBuddy/20260106104955
+python EduDigest-Automation/simple_main.py
+```
+
+## 输出文件
+- `data/raw_data.json` - 原始数据
+- `data/structured_report_intelligent.json` - 处理后数据
+- `output/报告_*.pdf` - PDF 报告
+
+## 预期时间
+- 数据抓取: 30-60 秒
+- 智能处理: 60-120 秒
+- PDF 生成: 30-60 秒
+- **总计**: 2-5 分钟
+
+## 关键特性 ✅
+- ✓ 25 个数据源
+- ✓ 6 个智能分类
+- ✓ 摘要 400-600 字
+- ✓ 无 AI 水印
+- ✓ 专业排版
+- ✓ 结构化摘要（核心观点 + 关键数据 + 关键词）
+
+## 遇到问题？
+1. 查看日志: `logs/*.log`
+2. 检查文档: `完整运行说明.md`
+3. 验证环境: `check_env.py`
+
+## 项目位置
+```
+c:/Users/Administrator/CodeBuddy/20260106104955/EduDigest-Automation
+```

@@ -1,0 +1,128 @@
+{
+  "articles": [
+    {
+      "title": "教育部发布职业教育高质量发展行动计划",
+      "content": "本文详细探讨了教育部发布职业教育高质量发展行动计划的相关内容，分析了当前职业教育的现状与发展趋势，提出了具体的实施路径和政策建议。",
+      "source": "教育部",
+      "publish_date": "2026-02-12",
+      "url": "http://example.com/article/0",
+      "category_hint": "最新政策速递"
+    },
+    {
+      "title": "产教融合型企业认证管理办法出台",
+      "content": "本文详细探讨了产教融合型企业认证管理办法出台的相关内容，分析了当前职业教育的现状与发展趋势，提出了具体的实施路径和政策建议。",
+      "source": "中国职业技术教育",
+      "publish_date": "2026-02-19",
+      "url": "http://example.com/article/1",
+      "category_hint": "最新政策速递"
+    },
+    {
+      "title": "某职业技术学院校企共建智能制造产业学院",
+      "content": "本文详细探讨了某职业技术学院校企共建智能制造产业学院的相关内容，分析了当前职业教育的现状与发展趋势，提出了具体的实施路径和政策建议。",
+      "source": "职教圈",
+      "publish_date": "2026-02-15",
+      "url": "http://example.com/article/2",
+      "category_hint": "产教融合实践案例"
+    },
+    {
+      "title": "双师型教师队伍建设经验分享",
+      "content": "本文详细探讨了双师型教师队伍建设经验分享的相关内容，分析了当前职业教育的现状与发展趋势，提出了具体的实施路径和政策建议。",
+      "source": "国家发改委",
+      "publish_date": "2026-01-05",
+      "url": "http://example.com/article/3",
+      "category_hint": "产教融合实践案例"
+    },
+    {
+      "title": "职业教育数字化转型路径研究",
+      "content": "本文详细探讨了职业教育数字化转型路径研究的相关内容，分析了当前职业教育的现状与发展趋势，提出了具体的实施路径和政策建议。",
+      "source": "中国职业技术教育",
+      "publish_date": "2026-01-11",
+      "url": "http://example.com/article/4",
+      "category_hint": "研究与趋势分析"
+    },
+    {
+      "title": "2025年职业教育发展报告发布",
+      "content": "本文详细探讨了2025年职业教育发展报告发布的相关内容，分析了当前职业教育的现状与发展趋势，提出了具体的实施路径和政策建议。",
+      "source": "教育部",
+      "publish_date": "2026-01-03",
+      "url": "http://example.com/article/5",
+      "category_hint": "研究与趋势分析"
+    },
+    {
+      "title": "职业教育服务区域经济发展模式探讨",
+      "content": "本文详细探讨了职业教育服务区域经济发展模式探讨的相关内容，分析了当前职业教育的现状与发展趋势，提出了具体的实施路径和政策建议。",
+      "source": "中国职业技术教育",
+      "publish_date": "2026-02-19",
+      "url": "http://example.com/article/6",
+      "category_hint": "研究与媒体观察"
+    },
+    {
+      "title": "现代学徒制试点经验总结",
+      "content": "本文详细探讨了现代学徒制试点经验总结的相关内容，分析了当前职业教育的现状与发展趋势，提出了具体的实施路径和政策建议。",
+      "source": "人民网",
+      "publish_date": "2026-01-16",
+      "url": "http://example.com/article/7",
+      "category_hint": "研究与媒体观察"
+    },
+    {
+      "title": "Germany's Dual Vocational Training System: A Model for Success",
+      "content": "This article discusses Germany's Dual Vocational Training System: A Model for Success and provides insights into international vocational education practices.",
+      "source": "Times Higher Education",
+      "publish_date": "2026-02-13",
+      "url": "http://example.com/intl/8",
+      "category_hint": "国外典型案例与经验",
+      "is_international": true,
+      "original_content": "Original text for Germany's Dual Vocational Training System: A Model for Success: This is the full original content in English."
+    },
+    {
+      "title": "OECD Report: Skills for the Future of Work",
+      "content": "This article discusses OECD Report: Skills for the Future of Work and provides insights into international vocational education practices.",
+      "source": "Times Higher Education",
+      "publish_date": "2026-02-07",
+      "url": "http://example.com/intl/9",
+      "category_hint": "研究与趋势分析",
+      "is_international": true,
+      "original_content": "Original text for OECD Report: Skills for the Future of Work: This is the full original content in English."
+    },
+    {
+      "title": "UNESCO Launches New TVET Strategy 2025-2030",
+      "content": "This article discusses UNESCO Launches New TVET Strategy 2025-2030 and provides insights into international vocational education practices.",
+      "source": "UNESCO-UNEVOC",
+      "publish_date": "2026-02-04",
+      "url": "http://example.com/intl/10",
+      "category_hint": "国外职业教育动态",
+      "is_international": true,
+      "original_content": "Original text for UNESCO Launches New TVET Strategy 2025-2030: This is the full original content in English."
+    },
+    {
+      "title": "Australia's Vocational Education Reforms Show Positive Results",
+      "content": "This article discusses Australia's Vocational Education Reforms Show Positive Results and provides insights into international vocational education practices.",
+      "source": "OECD",
+      "publish_date": "2026-01-08",
+      "url": "http://example.com/intl/11",
+      "category_hint": "国外职业教育动态",
+      "is_international": true,
+      "original_content": "Original text for Australia's Vocational Education Reforms Show Positive Results: This is the full original content in English."
+    },
+    {
+      "title": "US Community Colleges Expand Industry Partnerships",
+      "content": "This article discusses US Community Colleges Expand Industry Partnerships and provides insights into international vocational education practices.",
+      "source": "OECD",
+      "publish_date": "2026-02-15",
+      "url": "http://example.com/intl/12",
+      "category_hint": "国外典型案例与经验",
+      "is_international": true,
+      "original_content": "Original text for US Community Colleges Expand Industry Partnerships: This is the full original content in English."
+    },
+    {
+      "title": "Digital Skills Gap: Global Challenges and Solutions",
+      "content": "This article discusses Digital Skills Gap: Global Challenges and Solutions and provides insights into international vocational education practices.",
+      "source": "UNESCO-UNEVOC",
+      "publish_date": "2026-02-06",
+      "url": "http://example.com/intl/13",
+      "category_hint": "研究与趋势分析",
+      "is_international": true,
+      "original_content": "Original text for Digital Skills Gap: Global Challenges and Solutions: This is the full original content in English."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 配置文件（敏感信息）
+.env
+config/settings_local.yaml
+
+# 数据文件
+data/*.json
+data/*.csv
+cache/
+
+# 输出文件
+output/*.pdf
+output/*.html
+
+# 日志
+logs/*.log
+
+# Scrapy
+.scrapy/
+
+# Playwright
+.pytest_cache/
+playwright-report/
+
+# 临时文件
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# 下载的文件
+downloads/

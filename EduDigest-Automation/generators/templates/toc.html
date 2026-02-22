@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>目录 - {{ report.title }}</title>
+    <link rel="stylesheet" href="{{ css_path }}">
+</head>
+<body class="toc-page">
+    <div class="toc-container">
+        <h1 class="toc-title">目 录</h1>
+        
+        <div class="toc-list">
+            {% for category in categories %}
+            <div class="toc-category">
+                <div class="toc-category-title">{{ category.name }}</div>
+                <div class="toc-items">
+                    {% for item in category.items %}
+                    <div class="toc-item">
+                        <a href="#article-{{ item.source_index }}" class="toc-link">
+                            <span class="toc-item-title">{{ item.title }}</span>
+                            <span class="toc-item-page">[{{ item.source_index }}]</span>
+                        </a>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+            
+            <div class="toc-category">
+                <div class="toc-category-title">参考资料</div>
+                <div class="toc-items">
+                    <div class="toc-item">
+                        <a href="#references" class="toc-link">
+                            <span class="toc-item-title">参考文献列表</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

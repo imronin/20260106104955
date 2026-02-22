@@ -1,0 +1,43 @@
+
+======================================================================
+运行时间: 2026-01-06 15:36:28
+======================================================================
+
+尝试运行 simple_main.py...
+
+
+[ERROR] 运行失败
+错误类型: UnicodeEncodeError
+错误信息: 'gbk' codec can't encode character '\u274c' in position 2: illegal multibyte sequence
+
+完整错误堆栈:
+Traceback (most recent call last):
+  File "c:\Users\Administrator\CodeBuddy\20260106104955\EduDigest-Automation\simple_main.py", line 139, in main
+    app = EduDigestSimple()
+  File "c:\Users\Administrator\CodeBuddy\20260106104955\EduDigest-Automation\simple_main.py", line 35, in __init__
+    self.config = config_loader.load_settings()
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\Administrator\CodeBuddy\20260106104955\EduDigest-Automation\utils\config_loader.py", line 46, in load_settings
+    with open(settings_file, 'r', encoding='utf-8') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'config\\settings.yaml\\settings.yaml'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\Administrator\CodeBuddy\20260106104955\EduDigest-Automation\capture_error.py", line 29, in <module>
+    simple_main.main()
+    ~~~~~~~~~~~~~~~~^^
+  File "c:\Users\Administrator\CodeBuddy\20260106104955\EduDigest-Automation\simple_main.py", line 153, in main
+    print(f"\n❌ 运行失败: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'gbk' codec can't encode character '\u274c' in position 2: illegal multibyte sequence
+
+======================================================================
+
+======================================================================
+运行时间: 2026-01-06 15:43:31
+======================================================================
+
+尝试运行 simple_main.py...
+
